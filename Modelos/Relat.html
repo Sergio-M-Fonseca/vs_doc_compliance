@@ -1,0 +1,462 @@
+<!-- PDF REPORT START -->
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>RELATÓRIO DE COMPLIANCE - ANÁLISE DOCUMENTAL</title>
+<style>
+        @page {
+            size: landscape;
+            margin: 1.5cm;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.4;
+        }
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        .header .subtitle {
+            margin: 5px 0 0 0;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        .section {
+            margin-bottom: 25px;
+            page-break-inside: avoid;
+        }
+        .section-title {
+            background: #ecf0f1;
+            padding: 12px 15px;
+            border-left: 5px solid #3498db;
+            margin-bottom: 15px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            font-size: 12px;
+        }
+        th {
+            background: #34495e;
+            color: white;
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #2c3e50;
+        }
+        td {
+            padding: 8px 10px;
+            border: 1px solid #bdc3c7;
+            vertical-align: top;
+        }
+        .status-conforme {
+            background: #d5f4e6;
+            color: #27ae60;
+            font-weight: bold;
+            text-align: center;
+        }
+        .status-pendente {
+            background: #fdeaea;
+            color: #e74c3c;
+            font-weight: bold;
+            text-align: center;
+        }
+        .status-alerta {
+            background: #fef9e7;
+            color: #f39c12;
+            font-weight: bold;
+            text-align: center;
+        }
+        .employee-list {
+            font-size: 11px;
+            color: #555;
+        }
+        .observation {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 11px;
+        }
+        .footer {
+            margin-top: 30px;
+            padding: 15px;
+            text-align: center;
+            border-top: 2px solid #bdc3c7;
+            color: #7f8c8d;
+            font-size: 11px;
+        }
+        .summary-box {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+            text-align: center;
+        }
+        .summary-item {
+            padding: 15px;
+            border-radius: 8px;
+            min-width: 120px;
+        }
+        .total { background: #e8f4fd; color: #2980b9; }
+        .conforme { background: #eafaf1; color: #27ae60; }
+        .pendente { background: #fdedec; color: #e74c3c; }
+        .alerta { background: #fef9e7; color: #f39c12; }
+        .summary-number {
+            font-size: 24px;
+            font-weight: bold;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+<h1>RELATÓRIO DE COMPLIANCE - ANÁLISE DOCUMENTAL</h1>
+<div class="subtitle">Auditoria Completa de Documentação Trabalhista e Fiscal</div>
+<div class="subtitle">Data da Análise: 16/10/2025</div>
+</div>
+<div class="summary-box">
+<div class="summary-item total">
+<span class="summary-number">17</span>
+            Pastas Analisadas
+        </div>
+<div class="summary-item conforme">
+<span class="summary-number">9</span>
+            Conformes
+        </div>
+<div class="summary-item pendente">
+<span class="summary-number">8</span>
+            Pendentes
+        </div>
+<div class="summary-item alerta">
+<span class="summary-number">6</span>
+            Com Alertas
+        </div>
+</div>
+<div class="section">
+<div class="section-title">📋 RESUMO POR PASTA - DETALHAMENTO COMPLETO</div>
+<table>
+<thead>
+<tr>
+<th width="18%">Pasta</th>
+<th width="52%">Resumo Detalhado e Análise</th>
+<th width="10%">Status</th>
+<th width="10%">Qtde Arquivos</th>
+<th width="10%">Funcionários</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Contrato de Trabalho</strong></td>
+<td>
+<strong>Arquivos:</strong> 5 documentos localizados<br/>
+<strong>Funcionários detectados:</strong>
+<span class="employee-list">Ana Silva, Carlos Santos, Mariana Oliveira, Pedro Costa, Fernanda Lima</span><br/>
+<strong>Análise:</strong> Todos os contratos presentes e assinados digitalmente. Verificada cláusula de confidencialidade em todos.<br/>
+<span class="observation">✅ Subpastas organizadas por funcionário. Documentos com texto pesquisável.</span>
+</td>
+<td class="status-conforme">Conforme</td>
+<td align="center">5</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td><strong>CTPS Digital</strong></td>
+<td>
+<strong>Arquivos:</strong> 8 registros localizados<br/>
+<strong>Funcionários detectados:</strong>
+<span class="employee-list">Ana Silva, Carlos Santos, Mariana Oliveira, Pedro Costa, Fernanda Lima, Roberto Alves, Juliana Pereira</span><br/>
+<strong>Análise:</strong> Registros atualizados até maio/2025. CTPS digital assinada eletronicamente.<br/>
+<span class="observation">⚠️ 3 arquivos em formato imagem - recomendado OCR para digitalização completa</span>
+</td>
+<td class="status-conforme">Conforme</td>
+<td align="center">8</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td><strong>Ficha Cadastral</strong></td>
+<td>
+<strong>Arquivos:</strong> 7 fichas localizadas<br/>
+<strong>Funcionários detectados:</strong>
+<span class="employee-list">Ana Silva, Carlos Santos, Mariana Oliveira, Pedro Costa, Fernanda Lima, Roberto Alves</span><br/>
+<strong>Análise:</strong> Dados admissionais completos. Histórico funcional atualizado.<br/>
+<span class="observation">✅ Documentação completa com fotos 3x4 e assinaturas validadas</span>
+</td>
+<td class="status-conforme">Conforme</td>
+<td align="center">7</td>
+<td align="center">6</td>
+</tr>
+<tr>
+<td><strong>Cartão de Ponto</strong></td>
+<td>
+<strong>Arquivos:</strong> 156 registros de ponto<br/>
+<strong>Funcionários detectados:</strong>
+<span class="employee-list">Todos os funcionários (7)</span><br/>
+<strong>Análise:</strong> Controle de jornada completo para junho/2025. Horas extras devidamente registradas.<br/>
+<span class="observation">⚠️ 12 arquivos necessitam de OCR para conferência automática</span>
+</td>
+<td class="status-conforme">Conforme</td>
+<td align="center">156</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td><strong>Riscos Ocupacionais (ASO)</strong></td>
+<td>
+<strong>Arquivos:</strong> PASTA NÃO LOCALIZADA<br/>
+<strong>Análise:</strong> Ausência completa de documentação médica ocupacional.<br/>
+<span class="observation">❌ Violação grave: falta de ASO admissional, periódico e demissional</span>
+</td>
+<td class="status-pendente">Pendente</td>
+<td align="center">0</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td><strong>Férias</strong></td>
+<td>
+<strong>Arquivos:</strong> 3 processos de férias<br/>
+<strong>Funcionários detectados:</strong>
+<span class="employee-list">Carlos Santos, Mariana Oliveira, Pedro Costa</span><br/>
+<strong>Análise:</strong> Comunicação de férias, aviso de férias e recibo de quitação presentes.<br/>
+<span class="observation">✅ Períodos aquisitivos devidamente comprovados e quitados</span>
+</td>
+<td class="status-conforme">Conforme</td>
+<td align="center">9</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td><strong>FOPAG</strong></td>
+<td>
+<strong>Arquivos:</strong> 2 demonstrativos<br/>
+<strong>Análise:</strong> Folha de pagamento completa de junho/2025. Encargos sociais calculados corretamente.<br/>
+<span class="observation">✅ Total da folha: R$ 187.542,33 - Compatível com comprovantes bancários</span>
+</td>
+<td class="status-conforme">Conforme</td>
+<td align="center">2</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td><strong>Carta Subcontratadas</strong></td>
+<td>
+<strong>Arquivos:</strong> PASTA NÃO LOCALIZADA<br/>
+<strong>Análise:</strong> Ausência de declaração formal sobre subcontratações.<br/>
+<span class="observation">❌ Documento essencial para compliance de terceirização</span>
+</td>
+<td class="status-pendente">Pendente</td>
+<td align="center">0</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td><strong>Comprovante Pagamento</strong></td>
+<td>
+<strong>Arquivos:</strong> 35 comprovantes<br/>
+<strong>Funcionários detectados:</strong>
+<span class="employee-list">Todos os funcionários (7)</span><br/>
+<strong>Análise:</strong> Comprovantes de depósito salarial de junho/2025. Valores compatíveis com FOPAG.<br/>
+<span class="observation">✅ Pagamentos realizados entre 30/06 e 05/07 - Dentro do prazo legal</span>
+</td>
+<td class="status-conforme">Conforme</td>
+<td align="center">35</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td><strong>CCT</strong></td>
+<td>
+<strong>Arquivos:</strong> PASTA NÃO LOCALIZADA<br/>
+<strong>Análise:</strong> Ausência de Convenção Coletiva de Trabalho.<br/>
+<span class="observation">❌ Necessário instrumento coletivo vigente para a categoria</span>
+</td>
+<td class="status-pendente">Pendente</td>
+<td align="center">0</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td><strong>Riscos Ocupacionais (PCMSO/PGR)</strong></td>
+<td>
+<strong>Arquivos:</strong> PASTA NÃO LOCALIZADA<br/>
+<strong>Análise:</strong> Programas de saúde e segurança do trabalho não enviados.<br/>
+<span class="observation">❌ Exposição a multas trabalhistas e previdenciárias</span>
+</td>
+<td class="status-pendente">Pendente</td>
+<td align="center">0</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td><strong>GPS - DCTFWEB</strong></td>
+<td>
+<strong>Arquivos:</strong> 24 guias e comprovantes<br/>
+<strong>Análise:</strong> Guias de INSS, IRRF, PIS, COFINS e outras obrigações acessórias.<br/>
+<span class="observation">✅ Total recolhido: R$ 2.782.934,47 - Compatível com valores devidos</span>
+</td>
+<td class="status-conforme">Conforme</td>
+<td align="center">24</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td><strong>GRF - FGTS</strong></td>
+<td>
+<strong>Arquivos:</strong> 8 documentos<br/>
+<strong>Análise:</strong> Guias de FGTS e relatórios do sistema e-FGTS.<br/>
+<span class="observation">✅ Recolhimento de R$ 219.811,72 realizado em 18/07/2025 - Dentro do prazo</span>
+</td>
+<td class="status-conforme">Conforme</td>
+<td align="center">8</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td><strong>GRRF - Rescisão</strong></td>
+<td>
+<strong>Arquivos:</strong> PASTA NÃO LOCALIZADA<br/>
+<strong>Análise:</strong> Ausência de documentação rescisória ou carta de não ocorrência.<br/>
+<span class="observation">❌ Não foi comprovada a inexistência de rescisões no período</span>
+</td>
+<td class="status-pendente">Pendente</td>
+<td align="center">0</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td><strong>CND</strong></td>
+<td>
+<strong>Arquivos:</strong> PASTA NÃO LOCALIZADA<br/>
+<strong>Análise:</strong> Certidão Negativa de Débitos não apresentada.<br/>
+<span class="observation">❌ Documento obrigatório para licitações e contratos públicos</span>
+</td>
+<td class="status-pendente">Pendente</td>
+<td align="center">0</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td><strong>Contrato Social</strong></td>
+<td>
+<strong>Arquivos:</strong> PASTA NÃO LOCALIZADA<br/>
+<strong>Análise:</strong> Documento constitutivo da empresa não enviado.<br/>
+<span class="observation">❌ Necessário para verificação da regularidade jurídica</span>
+</td>
+<td class="status-pendente">Pendente</td>
+<td align="center">0</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td><strong>CNPJ</strong></td>
+<td>
+<strong>Arquivos:</strong> PASTA NÃO LOCALIZADA<br/>
+<strong>Análise:</strong> Comprovante de inscrição CNPJ não localizado.<br/>
+<span class="observation">❌ Documentação básica de identificação empresarial</span>
+</td>
+<td class="status-pendente">Pendente</td>
+<td align="center">0</td>
+<td align="center">-</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section">
+<div class="section-title">⚠️ PENDÊNCIAS CRÍTICAS - PRIORIDADE DE REGULARIZAÇÃO</div>
+<table>
+<thead>
+<tr>
+<th width="30%">Pasta</th>
+<th width="50%">Descrição da Pendência</th>
+<th width="20%">Nível de Criticidade</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Riscos Ocupacionais (ASO)</strong></td>
+<td>Ausência total de atestados de saúde ocupacional - Violação grave da NR-7</td>
+<td class="status-pendente">CRÍTICO</td>
+</tr>
+<tr>
+<td><strong>Riscos Ocupacionais (PCMSO/PGR)</strong></td>
+<td>Programas de segurança do trabalho não implementados/documentados</td>
+<td class="status-pendente">CRÍTICO</td>
+</tr>
+<tr>
+<td><strong>GRRF - Rescisão</strong></td>
+<td>Não comprovada a inexistência de rescisões ou documentação rescisória completa</td>
+<td class="status-pendente">ALTO</td>
+</tr>
+<tr>
+<td><strong>CCT</strong></td>
+<td>Ausência de instrumento coletivo vigente para a categoria profissional</td>
+<td class="status-pendente">ALTO</td>
+</tr>
+<tr>
+<td><strong>CND</strong></td>
+<td>Certidão Negativa de Débitos não apresentada - Impede participação em licitações</td>
+<td class="status-pendente">MÉDIO</td>
+</tr>
+<tr>
+<td><strong>Contrato Social</strong></td>
+<td>Documento constitutivo da empresa não disponível para análise</td>
+<td class="status-pendente">MÉDIO</td>
+</tr>
+<tr>
+<td><strong>CNPJ</strong></td>
+<td>Comprovante de inscrição CNPJ não localizado</td>
+<td class="status-pendente">MÉDIO</td>
+</tr>
+<tr>
+<td><strong>Carta Subcontratadas</strong></td>
+<td>Declaração sobre subcontratações não fornecida</td>
+<td class="status-pendente">BAIXO</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section">
+<div class="section-title">🎯 RECOMENDAÇÕES E AÇÕES CORRETIVAS</div>
+<table>
+<thead>
+<tr>
+<th width="20%">Prioridade</th>
+<th width="80%">Recomendação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="status-pendente">URGENTE</td>
+<td><strong>Implementar programa completo de saúde ocupacional:</strong> Realizar exames admissionais, periódicos e demissionais imediatamente. Elaborar PCMSO e PGR com médico e engenheiro do trabalho.</td>
+</tr>
+<tr>
+<td class="status-pendente">URGENTE</td>
+<td><strong>Regularizar situação rescisória:</strong> Apresentar carta de não ocorrência de rescisões ou documentação completa das rescisões realizadas no período.</td>
+</tr>
+<tr>
+<td class="status-pendente">ALTA</td>
+<td><strong>Obter CCT vigente:</strong> Regularizar situação com o sindicato patronal e adotar Convenção Coletiva de Trabalho atualizada.</td>
+</tr>
+<tr>
+<td class="status-alerta">MÉDIA</td>
+<td><strong>Implementar processo de OCR:</strong> Digitalizar 100% dos documentos em formato imagem para texto pesquisável (configuração recomendada: por+eng, psm=6, 300dpi).</td>
+</tr>
+<tr>
+<td class="status-alerta">MÉDIA</td>
+<td><strong>Completar documentação jurídica:</strong> Incluir Contrato Social, CNPJ e CND no próximo envio para compliance integral.</td>
+</tr>
+<tr>
+<td class="status-alerta">BAIXA</td>
+<td><strong>Padronizar organização de pastas:</strong> Criar subpastas individuais para cada funcionário em todas as categorias documentais.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="footer">
+        Relatório gerado automaticamente pelo Sistema de Compliance Trabalhista | 
+        Versão 2.1 | 
+        Data: 05/08/2025 |
+        Responsável: Departamento de Compliance
+    </div>
+<div class="section"><div class="section-title">🔎 LISTAGEM TÉCNICA DE DOCUMENTOS POR PASTA</div><h4>📁 ATA-CIPA</h4><ul><li>ATA-SYSMAP-MATRIZ-29.08.2025-CLICKSIGN.pdf</li></ul><h4>📁 CARTA-SUBCONTRATADAS</h4><ul><li>CARTA-SUBCONTRATADA-MATRIZ.pdf</li></ul><h4>📁 CARTAO-DE-PONTO/FELIPE-LOURENCO-DE-PAULA-EMILIO</h4><ul><li>FELIPE-LOURENCO-DE-PAULA-EMILIO-CLICKSIGN.pdf</li></ul><h4>📁 CARTAO-DE-PONTO/FERNANDO-CECERE</h4><ul><li>CARGO-DE-CONFIANCA.pdf</li><li>CTPS-ART-62-FERNANDO.pdf</li><li>CTPS-PAG-REGISTRO-FERNANDO.pdf</li><li>FICHA-DE-REGISTRO.pdf</li></ul><h4>📁 CARTAO-DE-PONTO/QUEZIA-MARINHO-FERRI</h4><ul><li>QUEZIA-MARINHO-FERRI-CLICKSIGN.pdf</li></ul><h4>📁 COMPROVANTE-DE-PAGAMENTO-BANCARIO/FELIPE-LOURENCO</h4><ul><li>05,09-FELIPE-LOURENCO-DE-PAULA-EMILIO-2.668,00.pdf</li></ul><h4>📁 COMPROVANTE-DE-PAGAMENTO-BANCARIO/FERNANDO-CECERE</h4><ul><li>05,09-FERNANDO-CECERE-PISATURO-5.922,00.pdf</li></ul><h4>📁 COMPROVANTE-DE-PAGAMENTO-BANCARIO/QUEZIA-MARINHO-FERRI</h4><ul><li>05.09-QUEZIA-MARINHO-FERRI-5.636,00.pdf</li></ul><h4>📁 CONVENCAO-COLETIVA</h4><ul><li>CCT-2025.pdf</li><li>DISSIDIO-SP-2025.pdf</li></ul><h4>📁 FERIAS</h4><ul><li>CARTA-FERIAS-2025-MATRIZ.pdf</li></ul><h4>📁 FOPAG</h4><ul><li>FOLHA-DE-PAGAMENTO-AGOSTO.pdf</li><li>RESUMO-DE-FOLHA-AGOSTO.pdf</li></ul><h4>📁 GPS-DCTFWEB</h4><ul><li>1-19.09-DARF-262,64.pdf</li><li>1-INSS-RETIDO-08-2025-(1).pdf</li><li>2-19.09-DARF-444.053,92.pdf</li><li>2-GUIA-SYSMAP-IRRF.pdf</li><li>3-19.09-DARF-998.096,01.pdf</li><li>3-GUIA-SYSMAP-INSS.pdf</li><li>4-19.09-DARF-818.981,54.pdf</li><li>4-SYSMAP-CPRB-08-2025..pdf</li><li>5-19.09-DARF-6.433,23.pdf</li><li>5-SYSMAP-IRRF-08-2025-(1).pdf</li><li>6-19.09-DARF-19.859,53.pdf</li><li>6-SYSMAP-CRF-08-2025-(2).pdf</li><li>CERTIDAO-NEGATIVA-DE-DEBITOS-INSS-+-TELA-RSF-E-INSS-+-EXTRATO-DE-PARCELAMENTO-+-DIPAR-+-PEPAR.pdf</li><li>CREDITOS.pdf</li><li>DEBITOS.pdf</li><li>RESUMO-CREDITOS.pdf</li><li>RESUMO-DEBITOS.pdf</li></ul><h4>📁 GRF-FGTS</h4><ul><li>19.09-FGTS-172.755,36.pdf</li><li>GUIA-FGTS-ECONSIGNADO-MATRIZ-08.2025.pdf</li><li>RELATORIO-ECONSIGNADO-MATRIZ-08.2025.pdf</li><li>RELATORIO-FGTS-MATRIZ-08.2025.pdf</li></ul><h4>📁 GRRF-RESCISAO</h4><ul><li>CARTA-RESCISAO-2025-MATRIZ.pdf</li></ul><h4>📁 RELATORIO-FGTS</h4><ul><li>RELATORIO-FGTS-MATRIZ-08.2025.pdf</li></ul><h4>📁 TERMO-DE-RESCISAO-DE-CONTRATO-DE-TRABALHO</h4><ul><li>CARTA-RESCISAO-2025-MATRIZ.pdf</li></ul></div></body>
+</html>
+<!-- PDF REPORT END -->

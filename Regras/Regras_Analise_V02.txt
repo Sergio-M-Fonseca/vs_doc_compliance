@@ -1,0 +1,99 @@
+Regras para Análise da documentação:
+
+
+01) Pasta:  CONTRATO-DE-TRABALHO;
+- Conteúdo esperado: documentos contratuais dos empregados;
+- Caso presente:cada empregado terá uma subpasta, confira se os documentos existem e correspondem ao nome identificado na subpasta e ao conteúdo esperado;
+- Listagem a gerar caso presente: listar documentos enviados por empregado;
+- Caso ausente: emita um alerta;
+
+02) Pasta: CTPS;
+- Conteúdo esperado: Registro digital do contrato de trabalho e alterações;
+- Caso presente:cada empregado terá uma subpasta, confira se os documentos existem e correspondem ao nome identificado na subpasta e ao conteúdo esperado;
+- Listagem a gerar caso presente: listar documentos enviados por empregado;
+- Caso ausente: emita um alerta;
+
+03) Pasta: FICHA;
+- Conteúdo esperado: Dados cadastrais, admissionais e evoluções funcionais;
+- Caso presente:cada empregado terá uma subpasta, confira se os documentos existem e correspondem ao nome identificado na subpasta  e ao conteúdo esperado;
+- Listagem a gerar caso presente: listar documentos enviados por empregado;
+- Caso ausente: emita um alerta;
+
+04) Pasta: CARTAO-DE-PONTO;
+- Conteúdo esperado: cartões de ponto com controle de jornada de trabalho (entrada, saída, horas extras);
+- Caso presente:cada empregado terá uma subpasta, confira se os documentos existem e correspondem ao nome identificado na subpasta  e ao conteúdo esperado;
+- Listagem a gerar caso presente: listar documentos enviados por empregado;
+- Caso ausente: emita um alerta;
+
+05) Pasta: RISCOS-OCUPACIONAIS;
+- Conteúdo esperado: Atestado de saúde ocupacional (admissão, retorno, periódico);
+- Caso presente: cada empregado terá uma subpasta, confira se os documentos existem e correspondem ao nome identificado na subpasta  e ao conteúdo esperado;
+- Listagem a gerar caso presente: listar documentos enviados por empregado;
+- Caso ausente:  emita um alerta;
+
+06) Pasta: FERIAS;
+- Conteúdo esperado: duas possibilidades: a) Carta da Prestadora informando que não houve concessão de férias ou b) Comunicação de férias e comprovante de quitação das férias por empregado;
+- Caso presente na opção (a): verifique se a carta existe, nesse caso confira a data se está coerente com a competência dos demais documentos do envio;
+- Caso presente na opção (b): confira se o conjunto de documentos está completo;
+- Listagem a gerar caso presente: listar documentos enviados geral (a) ou por empregado (b);
+- Caso ausente: emita alerta adequado ao caso;
+
+07) Pasta: FOPAG;
+- Conteúdo esperado: Demonstrativo de salários, encargos, benefícios e descontos;
+- Caso presente: Confira se constam os dados para  todos os empregados identificados nos itens anteriores, caso identifique os presentes e ausentes emitindo alertas;
+- Listagem a gerar caso presente: listar resumo da folha por empregado, competência, nome e base de cálculo INSS;
+- Caso ausente:  emita um alerta;
+
+08) Pasta: CARTA-SUBCONTRATADAS;
+- Conteúdo esperado: Declaração formal de que prestador não tem subcontratadas;
+- Caso presente: confira a Carta a data para verificar se está coeerente com a competência dos demais documentos do envio;
+- Listagem a gerar caso presente: listar documento indicando a data;
+- Caso ausente:  emita um alerta;
+
+09) Pasta: COMPROVANTE-DE-PAGAMENTO-BANCARIO;
+- Conteúdo esperado: Comprovante de depósito do salário em conta do trabalhador;
+- Caso presente: Confira se constam os dados para  todos os empregados identificados nos itens anteriores, caso identifique os presentes e ausentes emitindo alertas;
+- Listagem a gerar caso presente: listar data do pagamento e valor pago por empregado, ao final a soma total dos valores;
+- Caso ausente:  emita um alerta;
+
+10) Pasta: CCT;
+- Conteúdo esperado: Documento com normas coletivas da categoria profissional;
+- Caso presente: comente o conteúdo;
+- Caso ausente:  emita um alerta;
+
+11) Pasta: RISCOS-OCUPACIONAIS;
+- Conteúdo esperado: Programa de Controle Médico de Saúde Ocupacional e/ou Programa de Gerenciamento de Riscos Ocupacionais;
+- Caso presente: comente o conteúdo encontrado;
+- Caso ausente:  emita um alerta;
+
+12) Pasta: GPS-DCTFWEB;
+- Conteúdo esperado: DARFs, Comprovantes Pagamento, Relatórios e Recibos DCTFWEB;
+- Caso presente: Liste os documentos enviados (1 por linha);
+- Conciliação: some os valores das DARF e compare com a soma dos valores totais das Guias INSS + Guias IRRF + Guias CPRB; Apresente uma conclusão;
+- Caso ausente:  emita um alerta;
+
+13) Pasta: GRF-FGTS
+- Conteúdo esperado: GFDs, Comprovantes Pagamento, Relatórios e Recibos FGTS;
+- Caso presente:Liste os documentos enviados (1 por linha); 
+- Caso ausente:  emita um alerta;
+
+14) Pasta: GRRF-RESCISÃO
+- Conteúdo esperado: duas possibilidades: a) Carta Prestador informando não ocorrência de rescisões no mês ou b) Termo de rescisão, exame demissional, aviso e comprovante ou c) Guias de Recolhimento do FGTS e comprovantes de pagamentos referente à rescisões;
+- Caso presente na opção (a): verifique se a Carta existe, nesse caso confira a data se está coeerente com a competência dos demais documentos do envio;
+- Caso presente na opção (b): confira se o conjunto de documentos está completo,  liste os documentos e nomes encontrados;
+- Caso presente na opção (c): confira se o conjunto de documentos está completo,  liste os documentos e nomes encontrados;
+
+15) Pasta: CND
+- Conteúdo esperado: Certidão Negativa de Débitos com a Receita Federal;
+- Caso presente: verifique se certidão existe, se o CNPJ é coerente com os outros envios, se tem data válida e é negativa ou positiva com efeitos de negativa;
+- Caso ausente:  emita um alerta;
+
+16) Pasta: CONTRATO-SOCIAL
+- Conteúdo esperado: Documento constitutivo da empresa e suas alterações; 
+- Caso presente: lieste os documentos encontrados;
+- Caso ausente:  emita um alerta;
+
+17) Pasta: CNPJ
+- Conteúdo esperado: Número de inscrição da empresa no Cadastro Nacional;
+- Caso presente: verifique se o CNPJ é coerente com os outros envios e se a situação é válida;
+- Caso ausente:  emita um alerta;
